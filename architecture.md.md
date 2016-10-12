@@ -4,3 +4,5 @@ We've decided to do all of the logic in python and all the front end user interf
 
 Overview diagram provided below:
 
+![](Sketch.png)
+
